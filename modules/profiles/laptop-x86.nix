@@ -288,6 +288,7 @@ in
               }
             );
             passiveMonitor = {
+              enable = true;
               external = true;
               # Validated on Darter Pro's builtin ethernet across 50M-1G with
               # no netem drops.
