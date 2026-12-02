@@ -385,9 +385,10 @@ in
           idsvm = {
             # Off by default on the base Orin profile - only the *-extras
             # trial images (mvp-orinuser-trial-extras.nix) turn ids-vm on.
-            enable = false;
+            enable = true;
             evaluatedConfig = cfg.idsvmBase;
             passiveMonitor = {
+              enable = true;
               external = true;
               # Validated on Orin AGX across 50M-1G: cuts mirroring's host CPU
               # overhead from 9.26% to under 3%, with no packet loss.
